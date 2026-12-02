@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TO-DO list</title>
     <link rel="stylesheet" href="style.css">
-    </head>
+</head>
 <body>
     <div class="container">
         <div class="todo-app">
@@ -14,13 +14,14 @@
                 <input type="text" id="input-box" placeholder="Add your Text">
                 <button onclick="addTask()">Add</button>
             </div>
-            <ul id="list-container">
-                <!-- <li class="checked">Task 1</li>
-                <li>Task 2</li>
-                <li>Task 3</li> -->
-            </ul>
+            <div class="filters">
+                <button class="active" onclick="filterTasks('all', this)">All</button>
+                <button onclick="filterTasks('uncompleted', this)">Active</button>
+                <button onclick="filterTasks('completed', this)">Completed</button>
+            </div>
+            <ul id="list-container"></ul>
         </div>
     </div>
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
